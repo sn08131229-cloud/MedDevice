@@ -1,0 +1,69 @@
+[
+  {
+    "constant": false,
+    "inputs": [
+      {"name":"deviceCode","type":"string"},
+      {"name":"eventType","type":"string"},
+      {"name":"dataHash","type":"string"},
+      {"name":"operator","type":"string"},
+      {"name":"timestamp","type":"uint256"}
+    ],
+    "name": "registerDevice",
+    "outputs": [],
+    "payable": false,
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "constant": false,
+    "inputs": [
+      {"name":"deviceCode","type":"string"},
+      {"name":"eventType","type":"string"},
+      {"name":"dataHash","type":"string"},
+      {"name":"operator","type":"string"},
+      {"name":"timestamp","type":"uint256"}
+    ],
+    "name": "addFlowRecord",
+    "outputs": [],
+    "payable": false,
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "constant": true,
+    "inputs": [{"name":"deviceCode","type":"string"}],
+    "name": "getDeviceFlowCount",
+    "outputs": [{"name":"","type":"uint256"}],
+    "payable": false,
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "constant": true,
+    "inputs": [{"name":"deviceCode","type":"string"},{"name":"index","type":"uint256"}],
+    "name": "getDeviceFlowByIndex",
+    "outputs": [
+      {"name":"eventType","type":"string"},
+      {"name":"dataHash","type":"string"},
+      {"name":"operator","type":"string"},
+      {"name":"timestamp","type":"uint256"}
+    ],
+    "payable": false,
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "constant": true,
+    "inputs": [{"name":"deviceCode","type":"string"}],
+    "name": "getLatestDeviceStatus",
+    "outputs": [
+      {"name":"eventType","type":"string"},
+      {"name":"dataHash","type":"string"},
+      {"name":"operator","type":"string"},
+      {"name":"timestamp","type":"uint256"}
+    ],
+    "payable": false,
+    "stateMutability": "view",
+    "type": "function"
+  }
+]

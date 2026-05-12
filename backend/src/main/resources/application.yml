@@ -1,0 +1,35 @@
+spring:
+  profiles:
+    active: dev
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    banner: false
+
+jwt:
+  secret: ${JWT_SECRET:MedicalDeviceTrace2026SecretKeyForLocalDevelopment}
+  expiration: ${JWT_EXPIRATION:86400000}
+
+cors:
+  allowed-origins: http://localhost:5173,http://localhost:5174
+
+security:
+  limits:
+    login:
+      capacity: 8
+      windowSeconds: 60
+    ai:
+      capacity: 20
+      windowSeconds: 60
+
+ai:
+  enabled: true
+  provider: deepseek
+  apiKey: ${DEEPSEEK_API_KEY:}
+  baseUrl: https://api.deepseek.com
+  model: deepseek-chat
+  temperature: 0.1
+  maxTokens: 1200
+  timeoutSeconds: 45
